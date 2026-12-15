@@ -9,15 +9,19 @@
   "authorUrl": "",
   "pluginUrl": "",
   "manualUrl": "",
-  "sourceUrl": "https://github.com/hardyfinn/Morphader",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
     {
       "slug": "Morphader",
       "name": "Morphader",
-      "description": "Stereo audio crossfader with 14 ways from A to B: filter swap, gate chop, ring, vocoder, spectral handover, tape stop, crush, dub throw, reverb wash, grain shuffle, freeze, envelope swap, fold, equal power. CHARACTER shapes each mode, GLIDE and GO for timed transitions",
-      "tags": ["Mixer", "Effect", "Utility", "Visual"]
+      "description": "[Mixing + Controller] Stereo audio crossfader with 14 ways from A to B: filter swap, gate chop, ring, vocoder, spectral handover, tape stop, crush, dub throw, reverb wash, grain shuffle, freeze, envelope swap, fold, equal power. CHARACTER shapes each mode, GLIDE and GO for timed transitions",
+      "tags": [
+        "Mixer",
+        "Effect",
+        "Utility",
+        "Visual"
+      ]
     }
   ]
 }
